@@ -2,6 +2,8 @@
 
 **Resource-constrained orienteering on directed graphs.**
 
+**[Live demo](https://willemberry.github.io/Atlas/demo/)** · [Run locally](#interactive-demo)
+
 Atlas computes international itineraries under time windows, required visits,
 minimum stays, transport budgets and fixed endpoints. Its core is a custom
 bitmask branch-and-bound solver with Pareto dominance and admissible bounds,
@@ -173,3 +175,7 @@ multi-objective Pareto optima. Test data and case inputs are illustrative.
 Local verification: [44 tests passed and 97% combined line/branch coverage](docs/verification.md).
 
 MIT licensed.
+
+## Interactive demo
+
+The static dashboard reads the original scenario and benchmark files. Geographic land data is Natural Earth 1:110m (public domain), packaged by [world-atlas](https://github.com/topojson/world-atlas). From the repository root, run `python -m http.server 8000` and open [localhost:8000/demo/](http://localhost:8000/demo/). No external map or optimization service is used.
