@@ -2,7 +2,7 @@
 
 **Resource-constrained orienteering on directed graphs.**
 
-**[Live demo](https://willemberry.github.io/Atlas/demo/)** · [Run locally](#interactive-demo)
+**[Trip Planner](https://willemberry.github.io/Atlas/)** · [Research Dashboard](https://willemberry.github.io/Atlas/demo/) · [Run locally](#interactive-demo)
 
 Atlas computes international itineraries under time windows, required visits,
 minimum stays, transport budgets and fixed endpoints. Its core is a custom
@@ -178,4 +178,47 @@ MIT licensed.
 
 ## Interactive demo
 
-The static dashboard reads the original scenario and benchmark files. Geographic land data is Natural Earth 1:110m (public domain), packaged by [world-atlas](https://github.com/topojson/world-atlas). From the repository root, run `python -m http.server 8000` and open [localhost:8000/demo/](http://localhost:8000/demo/). No external map or optimization service is used.
+The [Trip Planner](https://willemberry.github.io/Atlas/) executes the same Python
+solver and independent validator in a Web Worker using Pyodide 0.27.7. Build a
+custom scenario from 83 cities or your own coordinates, edit directed legs,
+set budgets and time windows, choose exact or beam search, and export your
+scenario or verified itinerary. The [Research Dashboard](https://willemberry.github.io/Atlas/demo/)
+continues to display the original measured results.
+
+![Atlas browser planner](docs/planner.png)
+
+The Pages build packages the pinned Pyodide runtime (about 14 MB including
+WebAssembly and standard library), the original standard-library Python source
+and static assets. No backend, API requests, third-party map tiles or uploads
+of user scenarios are required. Initial runtime loading requires network
+access to the hosted static files. Pyodide is distributed under
+[MPL-2.0 with upstream source](https://github.com/pyodide/pyodide/tree/0.27.7);
+its Python and bundled components retain their upstream licenses. Geographic
+land data is Natural Earth 1:110m (public domain), packaged by
+[world-atlas](https://github.com/topojson/world-atlas).
+
+Run locally from the repository root (Node.js 22+ and Python 3.10+):
+
+```bash
+npm ci
+npm run build:pages
+python -m http.server 8000 --directory _site
+```
+
+Open [localhost:8000](http://localhost:8000/) or
+[localhost:8000/demo/](http://localhost:8000/demo/). Run browser integration
+tests with `npx playwright install chromium && npm run test:browser` after building.
+The tests launch the worker in Chromium, export the scenario, independently
+run the Python CLI with the equivalent inputs, and compare solver outputs.
+They also check infeasibility, scenario edits, local save/restore and mobile layout.
+
+The planner caps selected cities at 24, time horizons at 365 days, exact
+search at 20,000 states and beam search at width 64 / 3,000 expanded states.
+A 30-second computation deadline and cancel button terminate the worker;
+interrupted searches yield no proof. Synthetic estimates use straight-line
+great-circle distance and simple cost/time formulas; they are not flight
+quotes. Any directed edge can be edited or excluded. Optimality is relative
+to the input graph, costs, preferences, windows and fixed endpoints. Elapsed
+time includes stays, transit and waiting; dates use whole relative UTC days.
+Scenarios remain in browser storage when explicitly saved or in files when
+exported. No data is transmitted to an optimization service.

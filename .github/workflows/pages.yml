@@ -2,7 +2,7 @@ name: Deploy Atlas demo
 on:
   push:
     branches: [main]
-    paths: ["demo/**", "benchmarks/case_results.json", "benchmarks/summary.json", "examples/ninety_days.json", ".github/workflows/pages.yml"]
+    paths: ["planner/**", "demo/**", "src/atlas/**", "scripts/build_pages.py", "browser-tests/**", "package*.json", "benchmarks/case_results.json", "benchmarks/summary.json", "examples/ninety_days.json", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,14 +19,18 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run build:pages
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
       - uses: actions/configure-pages@v5
-      - name: Prepare static site
-        run: |
-          mkdir -p _site/demo _site/benchmarks _site/examples
-          cp demo/* _site/demo/
-          cp benchmarks/case_results.json benchmarks/summary.json _site/benchmarks/
-          cp examples/ninety_days.json _site/examples/
-          printf '%s\n' '<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=demo/"><title>Atlas demo</title><a href="demo/">Open Atlas demo</a></html>' > _site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
