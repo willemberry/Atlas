@@ -2,7 +2,15 @@
   "name": "atlas-browser",
   "version": "1.1.0",
   "private": true,
-  "scripts": {"build:pages":"python scripts/build_pages.py","test:browser":"node --test browser-tests/planner.test.cjs"},
-  "dependencies": {"pyodide":"0.27.7"},
-  "devDependencies": {"playwright":"1.51.1"}
+  "scripts": {
+    "build:pages": "python scripts/build_pages.py",
+    "test:browser": "node --test browser-tests/planner.test.cjs"
+  },
+  "dependencies": {
+    "pyodide": "0.27.7"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "131.0.1",
+    "playwright": "1.51.1"
+  }
 }
