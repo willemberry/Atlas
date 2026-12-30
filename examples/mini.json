@@ -1,0 +1,15 @@
+{
+  "start":"A","end":"D","horizon":18,"budget":8,
+  "destinations":[
+    {"name":"A","utility":0,"stay":1,"opens":0,"closes":18},
+    {"name":"B","utility":5,"stay":2,"opens":4,"closes":12,"mandatory":true},
+    {"name":"C","utility":8,"stay":2,"opens":0,"closes":18},
+    {"name":"D","utility":0,"stay":1,"opens":0,"closes":18}
+  ],
+  "edges":[
+    {"from":"A","to":"B","time":1,"cost":2},
+    {"from":"B","to":"C","time":2,"cost":3},
+    {"from":"C","to":"D","time":2,"cost":2},
+    {"from":"B","to":"D","time":3,"cost":2}
+  ]
+}

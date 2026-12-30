@@ -1,0 +1,671 @@
+[
+  {
+    "budget": 1000,
+    "algorithm": "exact",
+    "status": "infeasible",
+    "itinerary": null,
+    "stats": {
+      "expanded": 0,
+      "generated": 0,
+      "infeasible": 0,
+      "bound_pruned": 1,
+      "dominated": 0,
+      "beam_pruned": 0
+    },
+    "seconds": 0.0026585890000205836
+  },
+  {
+    "budget": 1500,
+    "algorithm": "exact",
+    "status": "optimal",
+    "itinerary": {
+      "visits": [
+        {
+          "name": "Nairobi",
+          "arrival": 0,
+          "begin": 0,
+          "depart": 2
+        },
+        {
+          "name": "Moshi",
+          "arrival": 3,
+          "begin": 3,
+          "depart": 10
+        },
+        {
+          "name": "Bangkok",
+          "arrival": 12,
+          "begin": 18,
+          "depart": 22
+        },
+        {
+          "name": "Siem Reap",
+          "arrival": 23,
+          "begin": 23,
+          "depart": 27
+        },
+        {
+          "name": "Samarkand",
+          "arrival": 30,
+          "begin": 43,
+          "depart": 47
+        },
+        {
+          "name": "Almaty",
+          "arrival": 48,
+          "begin": 48,
+          "depart": 52
+        },
+        {
+          "name": "Budapest",
+          "arrival": 54,
+          "begin": 65,
+          "depart": 69
+        },
+        {
+          "name": "Lisbon",
+          "arrival": 70,
+          "begin": 70,
+          "depart": 72
+        }
+      ],
+      "utility": 69,
+      "cost": 1474,
+      "travel": 11,
+      "finish": 72
+    },
+    "stats": {
+      "expanded": 56,
+      "generated": 723,
+      "infeasible": 357,
+      "bound_pruned": 309,
+      "dominated": 1,
+      "beam_pruned": 0
+    },
+    "seconds": 0.006898780999904375
+  },
+  {
+    "budget": 2000,
+    "algorithm": "exact",
+    "status": "optimal",
+    "itinerary": {
+      "visits": [
+        {
+          "name": "Nairobi",
+          "arrival": 0,
+          "begin": 0,
+          "depart": 2
+        },
+        {
+          "name": "Moshi",
+          "arrival": 3,
+          "begin": 3,
+          "depart": 10
+        },
+        {
+          "name": "Hanoi",
+          "arrival": 12,
+          "begin": 18,
+          "depart": 23
+        },
+        {
+          "name": "Siem Reap",
+          "arrival": 25,
+          "begin": 25,
+          "depart": 29
+        },
+        {
+          "name": "Manila",
+          "arrival": 31,
+          "begin": 31,
+          "depart": 35
+        },
+        {
+          "name": "Bangkok",
+          "arrival": 37,
+          "begin": 37,
+          "depart": 41
+        },
+        {
+          "name": "Luang Prabang",
+          "arrival": 43,
+          "begin": 43,
+          "depart": 47
+        },
+        {
+          "name": "Bishkek",
+          "arrival": 49,
+          "begin": 49,
+          "depart": 54
+        },
+        {
+          "name": "Samarkand",
+          "arrival": 56,
+          "begin": 56,
+          "depart": 60
+        },
+        {
+          "name": "Almaty",
+          "arrival": 61,
+          "begin": 61,
+          "depart": 65
+        },
+        {
+          "name": "Budapest",
+          "arrival": 67,
+          "begin": 67,
+          "depart": 71
+        },
+        {
+          "name": "Lisbon",
+          "arrival": 72,
+          "begin": 72,
+          "depart": 74
+        }
+      ],
+      "utility": 109,
+      "cost": 1863,
+      "travel": 19,
+      "finish": 74
+    },
+    "stats": {
+      "expanded": 2632,
+      "generated": 25681,
+      "infeasible": 11621,
+      "bound_pruned": 10708,
+      "dominated": 699,
+      "beam_pruned": 0
+    },
+    "seconds": 0.1857303320000483
+  },
+  {
+    "budget": 2500,
+    "algorithm": "exact",
+    "status": "optimal",
+    "itinerary": {
+      "visits": [
+        {
+          "name": "Nairobi",
+          "arrival": 0,
+          "begin": 0,
+          "depart": 2
+        },
+        {
+          "name": "Moshi",
+          "arrival": 3,
+          "begin": 3,
+          "depart": 10
+        },
+        {
+          "name": "Zanzibar",
+          "arrival": 12,
+          "begin": 12,
+          "depart": 16
+        },
+        {
+          "name": "Hanoi",
+          "arrival": 18,
+          "begin": 18,
+          "depart": 23
+        },
+        {
+          "name": "Siem Reap",
+          "arrival": 25,
+          "begin": 25,
+          "depart": 29
+        },
+        {
+          "name": "Manila",
+          "arrival": 31,
+          "begin": 31,
+          "depart": 35
+        },
+        {
+          "name": "Bangkok",
+          "arrival": 37,
+          "begin": 37,
+          "depart": 41
+        },
+        {
+          "name": "Luang Prabang",
+          "arrival": 43,
+          "begin": 43,
+          "depart": 47
+        },
+        {
+          "name": "Bishkek",
+          "arrival": 49,
+          "begin": 49,
+          "depart": 54
+        },
+        {
+          "name": "Dushanbe",
+          "arrival": 55,
+          "begin": 55,
+          "depart": 59
+        },
+        {
+          "name": "Samarkand",
+          "arrival": 61,
+          "begin": 61,
+          "depart": 65
+        },
+        {
+          "name": "Almaty",
+          "arrival": 66,
+          "begin": 66,
+          "depart": 70
+        },
+        {
+          "name": "Budapest",
+          "arrival": 72,
+          "begin": 72,
+          "depart": 76
+        },
+        {
+          "name": "Vienna",
+          "arrival": 77,
+          "begin": 77,
+          "depart": 80
+        },
+        {
+          "name": "Istanbul",
+          "arrival": 82,
+          "begin": 82,
+          "depart": 86
+        },
+        {
+          "name": "Lisbon",
+          "arrival": 87,
+          "begin": 87,
+          "depart": 89
+        }
+      ],
+      "utility": 141,
+      "cost": 2424,
+      "travel": 25,
+      "finish": 89
+    },
+    "stats": {
+      "expanded": 1614,
+      "generated": 12503,
+      "infeasible": 4390,
+      "bound_pruned": 5776,
+      "dominated": 695,
+      "beam_pruned": 0
+    },
+    "seconds": 0.10731253100004778
+  },
+  {
+    "budget": 3000,
+    "algorithm": "exact",
+    "status": "optimal",
+    "itinerary": {
+      "visits": [
+        {
+          "name": "Nairobi",
+          "arrival": 0,
+          "begin": 0,
+          "depart": 2
+        },
+        {
+          "name": "Zanzibar",
+          "arrival": 4,
+          "begin": 4,
+          "depart": 8
+        },
+        {
+          "name": "Kigali",
+          "arrival": 9,
+          "begin": 9,
+          "depart": 12
+        },
+        {
+          "name": "Moshi",
+          "arrival": 14,
+          "begin": 14,
+          "depart": 21
+        },
+        {
+          "name": "Bangkok",
+          "arrival": 23,
+          "begin": 23,
+          "depart": 27
+        },
+        {
+          "name": "Siem Reap",
+          "arrival": 28,
+          "begin": 28,
+          "depart": 32
+        },
+        {
+          "name": "Hanoi",
+          "arrival": 33,
+          "begin": 33,
+          "depart": 38
+        },
+        {
+          "name": "Manila",
+          "arrival": 39,
+          "begin": 39,
+          "depart": 43
+        },
+        {
+          "name": "Luang Prabang",
+          "arrival": 44,
+          "begin": 44,
+          "depart": 48
+        },
+        {
+          "name": "Bishkek",
+          "arrival": 50,
+          "begin": 50,
+          "depart": 55
+        },
+        {
+          "name": "Dushanbe",
+          "arrival": 56,
+          "begin": 56,
+          "depart": 60
+        },
+        {
+          "name": "Samarkand",
+          "arrival": 62,
+          "begin": 62,
+          "depart": 66
+        },
+        {
+          "name": "Almaty",
+          "arrival": 67,
+          "begin": 67,
+          "depart": 71
+        },
+        {
+          "name": "Budapest",
+          "arrival": 73,
+          "begin": 73,
+          "depart": 77
+        },
+        {
+          "name": "Vienna",
+          "arrival": 78,
+          "begin": 78,
+          "depart": 81
+        },
+        {
+          "name": "Istanbul",
+          "arrival": 83,
+          "begin": 83,
+          "depart": 87
+        },
+        {
+          "name": "Lisbon",
+          "arrival": 88,
+          "begin": 88,
+          "depart": 90
+        }
+      ],
+      "utility": 148,
+      "cost": 2599,
+      "travel": 23,
+      "finish": 90
+    },
+    "stats": {
+      "expanded": 1229,
+      "generated": 7590,
+      "infeasible": 2325,
+      "bound_pruned": 3277,
+      "dominated": 618,
+      "beam_pruned": 0
+    },
+    "seconds": 0.07520269700000881
+  },
+  {
+    "budget": 3500,
+    "algorithm": "exact",
+    "status": "optimal",
+    "itinerary": {
+      "visits": [
+        {
+          "name": "Nairobi",
+          "arrival": 0,
+          "begin": 0,
+          "depart": 2
+        },
+        {
+          "name": "Zanzibar",
+          "arrival": 4,
+          "begin": 4,
+          "depart": 8
+        },
+        {
+          "name": "Kigali",
+          "arrival": 9,
+          "begin": 9,
+          "depart": 12
+        },
+        {
+          "name": "Moshi",
+          "arrival": 14,
+          "begin": 14,
+          "depart": 21
+        },
+        {
+          "name": "Bangkok",
+          "arrival": 23,
+          "begin": 23,
+          "depart": 27
+        },
+        {
+          "name": "Siem Reap",
+          "arrival": 28,
+          "begin": 28,
+          "depart": 32
+        },
+        {
+          "name": "Hanoi",
+          "arrival": 33,
+          "begin": 33,
+          "depart": 38
+        },
+        {
+          "name": "Manila",
+          "arrival": 39,
+          "begin": 39,
+          "depart": 43
+        },
+        {
+          "name": "Luang Prabang",
+          "arrival": 44,
+          "begin": 44,
+          "depart": 48
+        },
+        {
+          "name": "Bishkek",
+          "arrival": 50,
+          "begin": 50,
+          "depart": 55
+        },
+        {
+          "name": "Dushanbe",
+          "arrival": 56,
+          "begin": 56,
+          "depart": 60
+        },
+        {
+          "name": "Samarkand",
+          "arrival": 62,
+          "begin": 62,
+          "depart": 66
+        },
+        {
+          "name": "Almaty",
+          "arrival": 67,
+          "begin": 67,
+          "depart": 71
+        },
+        {
+          "name": "Budapest",
+          "arrival": 73,
+          "begin": 73,
+          "depart": 77
+        },
+        {
+          "name": "Vienna",
+          "arrival": 78,
+          "begin": 78,
+          "depart": 81
+        },
+        {
+          "name": "Istanbul",
+          "arrival": 83,
+          "begin": 83,
+          "depart": 87
+        },
+        {
+          "name": "Lisbon",
+          "arrival": 88,
+          "begin": 88,
+          "depart": 90
+        }
+      ],
+      "utility": 148,
+      "cost": 2599,
+      "travel": 23,
+      "finish": 90
+    },
+    "stats": {
+      "expanded": 1332,
+      "generated": 7852,
+      "infeasible": 2425,
+      "bound_pruned": 3212,
+      "dominated": 684,
+      "beam_pruned": 0
+    },
+    "seconds": 0.07640092500002993
+  },
+  {
+    "budget": 4500,
+    "algorithm": "exact",
+    "status": "optimal",
+    "itinerary": {
+      "visits": [
+        {
+          "name": "Nairobi",
+          "arrival": 0,
+          "begin": 0,
+          "depart": 2
+        },
+        {
+          "name": "Zanzibar",
+          "arrival": 4,
+          "begin": 4,
+          "depart": 8
+        },
+        {
+          "name": "Kigali",
+          "arrival": 9,
+          "begin": 9,
+          "depart": 12
+        },
+        {
+          "name": "Moshi",
+          "arrival": 14,
+          "begin": 14,
+          "depart": 21
+        },
+        {
+          "name": "Bangkok",
+          "arrival": 23,
+          "begin": 23,
+          "depart": 27
+        },
+        {
+          "name": "Siem Reap",
+          "arrival": 28,
+          "begin": 28,
+          "depart": 32
+        },
+        {
+          "name": "Hanoi",
+          "arrival": 33,
+          "begin": 33,
+          "depart": 38
+        },
+        {
+          "name": "Manila",
+          "arrival": 39,
+          "begin": 39,
+          "depart": 43
+        },
+        {
+          "name": "Luang Prabang",
+          "arrival": 44,
+          "begin": 44,
+          "depart": 48
+        },
+        {
+          "name": "Bishkek",
+          "arrival": 50,
+          "begin": 50,
+          "depart": 55
+        },
+        {
+          "name": "Dushanbe",
+          "arrival": 56,
+          "begin": 56,
+          "depart": 60
+        },
+        {
+          "name": "Samarkand",
+          "arrival": 62,
+          "begin": 62,
+          "depart": 66
+        },
+        {
+          "name": "Almaty",
+          "arrival": 67,
+          "begin": 67,
+          "depart": 71
+        },
+        {
+          "name": "Budapest",
+          "arrival": 73,
+          "begin": 73,
+          "depart": 77
+        },
+        {
+          "name": "Vienna",
+          "arrival": 78,
+          "begin": 78,
+          "depart": 81
+        },
+        {
+          "name": "Istanbul",
+          "arrival": 83,
+          "begin": 83,
+          "depart": 87
+        },
+        {
+          "name": "Lisbon",
+          "arrival": 88,
+          "begin": 88,
+          "depart": 90
+        }
+      ],
+      "utility": 148,
+      "cost": 2599,
+      "travel": 23,
+      "finish": 90
+    },
+    "stats": {
+      "expanded": 1332,
+      "generated": 7852,
+      "infeasible": 2425,
+      "bound_pruned": 3212,
+      "dominated": 684,
+      "beam_pruned": 0
+    },
+    "seconds": 0.07034944600002291
+  }
+]

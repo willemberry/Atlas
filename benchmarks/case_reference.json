@@ -1,0 +1,123 @@
+{
+  "algorithm": "reference",
+  "status": "optimal",
+  "itinerary": {
+    "visits": [
+      {
+        "name": "Nairobi",
+        "arrival": 0,
+        "begin": 0,
+        "depart": 2
+      },
+      {
+        "name": "Zanzibar",
+        "arrival": 4,
+        "begin": 4,
+        "depart": 8
+      },
+      {
+        "name": "Kigali",
+        "arrival": 9,
+        "begin": 9,
+        "depart": 12
+      },
+      {
+        "name": "Moshi",
+        "arrival": 14,
+        "begin": 14,
+        "depart": 21
+      },
+      {
+        "name": "Bangkok",
+        "arrival": 23,
+        "begin": 23,
+        "depart": 27
+      },
+      {
+        "name": "Siem Reap",
+        "arrival": 28,
+        "begin": 28,
+        "depart": 32
+      },
+      {
+        "name": "Hanoi",
+        "arrival": 33,
+        "begin": 33,
+        "depart": 38
+      },
+      {
+        "name": "Manila",
+        "arrival": 39,
+        "begin": 39,
+        "depart": 43
+      },
+      {
+        "name": "Luang Prabang",
+        "arrival": 44,
+        "begin": 44,
+        "depart": 48
+      },
+      {
+        "name": "Bishkek",
+        "arrival": 50,
+        "begin": 50,
+        "depart": 55
+      },
+      {
+        "name": "Dushanbe",
+        "arrival": 56,
+        "begin": 56,
+        "depart": 60
+      },
+      {
+        "name": "Samarkand",
+        "arrival": 62,
+        "begin": 62,
+        "depart": 66
+      },
+      {
+        "name": "Almaty",
+        "arrival": 67,
+        "begin": 67,
+        "depart": 71
+      },
+      {
+        "name": "Budapest",
+        "arrival": 73,
+        "begin": 73,
+        "depart": 77
+      },
+      {
+        "name": "Vienna",
+        "arrival": 78,
+        "begin": 78,
+        "depart": 81
+      },
+      {
+        "name": "Istanbul",
+        "arrival": 83,
+        "begin": 83,
+        "depart": 87
+      },
+      {
+        "name": "Lisbon",
+        "arrival": 88,
+        "begin": 88,
+        "depart": 90
+      }
+    ],
+    "utility": 148,
+    "cost": 2599,
+    "travel": 23,
+    "finish": 90
+  },
+  "stats": {
+    "expanded": 0,
+    "generated": 0,
+    "infeasible": 0,
+    "bound_pruned": 0,
+    "dominated": 0,
+    "beam_pruned": 0
+  },
+  "seconds": 2.862139041999967
+}

@@ -1,2 +1,175 @@
 # Atlas
-A combinatorial optimization engine for resource-constrained travel itineraries.
+
+**Resource-constrained orienteering on directed graphs.**
+
+Atlas computes international itineraries under time windows, required visits,
+minimum stays, transport budgets and fixed endpoints. Its core is a custom
+bitmask branch-and-bound solver with Pareto dominance and admissible bounds,
+plus a bounded-width beam search for larger instances. An independent
+mixed-integer model validates optimality using SciPy/HiGHS.
+
+No flight API, external LLM, service account or paid infrastructure required.
+The default solver uses only the Python standard library.
+
+## Results
+
+Measured on 18 deterministic synthetic instances (three seeds at each of six
+sizes). Full data and methodology in [benchmarks](benchmarks/summary.md).
+
+| Destinations | Exact median | Exact proofs | Beam median | Beam feasible |
+|---:|---:|---:|---:|---:|
+| 6 | 0.20 ms | 3/3 | 0.21 ms | 3/3 |
+| 9 | 1.75 ms | 3/3 | 2.18 ms | 3/3 |
+| 12 | 13.30 ms | 3/3 | 10.60 ms | 3/3 |
+| 16 | 179.40 ms | 3/3 | 59.50 ms | 3/3 |
+| 22 | 1,567.53 ms | 2/3 | 131.61 ms | 3/3 |
+| 30 | 3,421.73 ms | 0/3 | 268.00 ms | 3/3 |
+
+The exact and independent MILP objective vectors agreed in all nine measured
+reference instances. At 9 nodes, the exact method expanded a median of 65
+labels versus 416 for enumeration. Beam search matched proven utility in all
+12 instances with 6–16 nodes; at 22 nodes its mean utility gap was 0.90% across
+two proven instances. The 30-node optima are unknown, so no optimality gap is
+reported there. All methods were capped as described below. These measurements
+characterize this workload only; they do not establish universal performance.
+
+![Measured runtime and utility gap](benchmarks/performance.png)
+
+## Quick start
+
+Python 3.10+.
+
+```bash
+git clone https://github.com/willemberry/Atlas.git
+cd Atlas
+python -m venv .venv
+source .venv/bin/activate
+pip install -e .
+atlas examples/mini.json
+atlas examples/ninety_days.json --algorithm beam --width 64
+atlas examples/ninety_days.json --budgets 1500 2000 2500 3000
+```
+
+Or install locally from a checkout/archive with `python -m pip install .`.
+The package name is `atlas-itinerary`; no PyPI publication is assumed.
+
+```python
+from pathlib import Path
+import json
+from atlas import Problem, solve, validate
+
+p = Problem.from_dict(json.loads(Path("examples/mini.json").read_text()))
+result = solve(p, "exact")
+assert result.status == "optimal"
+assert validate(p, result.itinerary.route) == result.itinerary
+print(result.itinerary.route, result.itinerary.score)
+```
+
+## Problem formulation
+
+Atlas solves a constrained variant of the NP-hard Orienteering Problem with
+Time Windows. Select a simple path from fixed start to fixed end, include all
+mandatory destinations, and maximize total destination utility subject to
+directed legs, edge cost budget and full-stay time windows. Ties minimize
+transport cost, then pure travel time, then final elapsed time. Waiting
+consumes elapsed time. Times and costs are integer quantities.
+
+[Mathematical formulation, proof of pruning and complexity](docs/algorithms.md)
+· [Input schema and CLI](docs/input.md)
+
+| Solver | Mechanism | Guarantee upon completion |
+|---|---|---|
+| exact | Depth-first bitmask search, relaxed shortest paths, Pareto dominance | Lexicographic optimum or infeasibility |
+| beam | Width-bounded layered search | Validated route, if found |
+| greedy | Single best immediate extension | Validated route, if found |
+| exhaustive | Enumerate all legal partial routes | Lexicographic optimum or infeasibility |
+| reference | Independent arc-flow MILP with integer service times | HiGHS proves each objective phase, or infeasibility |
+
+```mermaid
+flowchart TD
+    P["JSON / Python problem"] --> S["Validated model"]
+    S --> C["Custom search"]
+    S --> M["Independent MILP"]
+    C --> V["Route feasibility validator"]
+    M --> V
+    V --> R["Result and proof status"]
+```
+
+`src/atlas/model.py` defines schema and validator.
+`search.py` contains all custom solvers.
+`reference.py` builds a separate MILP; it never calls custom search.
+`cli.py` handles JSON and budget sweeps. Core search shares only the model
+and validator with the reference implementation.
+
+## Case study · 90 days
+
+A fictional relative-day itinerary spans Africa, Southeast Asia, Central Asia
+and Europe. Real cities are used, but transport edges, costs, durations,
+utilities and time windows are synthetic. Budgets cover transport only.
+No actual travel dates, flight availability or personal information are used.
+
+Nairobi and Lisbon are fixed endpoints; Moshi, Bangkok, Almaty, Samarkand and
+Budapest are required. Optional cities compete for scarce time and funds.
+The exact solver returned these proven budget-constrained results:
+
+| Budget (USD) | Utility | Spend | Transit days | Finish day |
+|---:|---:|---:|---:|---:|
+| 1,000 | infeasible | — | — | — |
+| 1,500 | 69 | 1,474 | 11 | 72 |
+| 2,000 | 109 | 1,863 | 19 | 74 |
+| 2,500 | 141 | 2,424 | 25 | 89 |
+| 3,000 | 148 | 2,599 | 23 | 90 |
+| 3,500 | 148 | 2,599 | 23 | 90 |
+| 4,500 | 148 | 2,599 | 23 | 90 |
+
+HiGHS independently confirmed the entire objective vector at the $3,000
+budget. Higher budgets do not improve utility here because time becomes
+binding. The chart shows service intervals and waiting, not flight schedules.
+
+![Budget sweep and selected 90-day itinerary](benchmarks/case.png)
+
+[Scenario JSON](examples/ninety_days.json) ·
+[Full results and schedules](benchmarks/case_results.json) ·
+[Independent reference result](benchmarks/case_reference.json)
+
+## Reproduce
+
+```bash
+python -m pip install -e '.[dev]'
+python -m pytest --cov=atlas --cov-branch --cov-report=term-missing
+python -m benchmarks.run
+python examples/generate_case.py
+python -m benchmarks.case_study
+python -m build
+```
+
+The benchmark harness generates dense directed graphs with incomplete arcs,
+a guaranteed feasible mandatory backbone, seeded utility and resource values,
+and restricted optional service windows. Three seeds per size; one timed call
+per algorithm/instance, median over seeds. Timing covers initialization,
+search and validation, excluding package import and input generation.
+Runs were invoked in the same process, interleaved by problem; the reference's
+first call may include lazy imports. No warm-up or concurrency isolation.
+Hardware and versions are in [environment.json](benchmarks/environment.json).
+Raw data in [results.csv](benchmarks/results.csv), machine-readable
+[summary.json](benchmarks/summary.json) and [summary table](benchmarks/summary.md).
+Exhaustive ≤9 nodes, MILP ≤12 nodes, all custom solvers capped at 20,000
+expanded states, beam width 64 and MILP limit 10 seconds per instance.
+Case study uses 200,000 custom states and 15 seconds for one independent check.
+For incomplete solves, gaps are computed only when another method proved
+the optimum. Utility gap alone does not establish full lexicographic agreement.
+
+## Limitations
+
+Static direct arcs, one visit per destination, additive transportation cost,
+positive stay lengths and integer time. No live timetables, lodging costs,
+visas, routing via unvisited cities, stochastic disruptions or dynamic pricing.
+Beam search can miss feasible routes. Exact search has exponential/factorial
+worst-case growth; a limit means the proof is unfinished. The MILP uses
+floating-point numerical optimization, so extreme magnitudes are unsupported.
+Budget sweeps sample the utility frontier rather than enumerate all
+multi-objective Pareto optima. Test data and case inputs are illustrative.
+
+Local verification: [44 tests passed and 97% combined line/branch coverage](docs/verification.md).
+
+MIT licensed.

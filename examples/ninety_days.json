@@ -1,0 +1,782 @@
+{
+  "start": "Nairobi",
+  "end": "Lisbon",
+  "horizon": 90,
+  "budget": 3000,
+  "destinations": [
+    {
+      "name": "Nairobi",
+      "utility": 0,
+      "stay": 2,
+      "opens": 0,
+      "closes": 27,
+      "mandatory": true
+    },
+    {
+      "name": "Moshi",
+      "utility": 18,
+      "stay": 7,
+      "opens": 0,
+      "closes": 27,
+      "mandatory": true
+    },
+    {
+      "name": "Zanzibar",
+      "utility": 8,
+      "stay": 4,
+      "opens": 0,
+      "closes": 27,
+      "mandatory": false
+    },
+    {
+      "name": "Kigali",
+      "utility": 7,
+      "stay": 3,
+      "opens": 0,
+      "closes": 27,
+      "mandatory": false
+    },
+    {
+      "name": "Bangkok",
+      "utility": 10,
+      "stay": 4,
+      "opens": 18,
+      "closes": 51,
+      "mandatory": true
+    },
+    {
+      "name": "Hanoi",
+      "utility": 12,
+      "stay": 5,
+      "opens": 18,
+      "closes": 51,
+      "mandatory": false
+    },
+    {
+      "name": "Luang Prabang",
+      "utility": 8,
+      "stay": 4,
+      "opens": 18,
+      "closes": 51,
+      "mandatory": false
+    },
+    {
+      "name": "Manila",
+      "utility": 9,
+      "stay": 4,
+      "opens": 18,
+      "closes": 51,
+      "mandatory": false
+    },
+    {
+      "name": "Siem Reap",
+      "utility": 10,
+      "stay": 4,
+      "opens": 18,
+      "closes": 51,
+      "mandatory": false
+    },
+    {
+      "name": "Almaty",
+      "utility": 9,
+      "stay": 4,
+      "opens": 43,
+      "closes": 73,
+      "mandatory": true
+    },
+    {
+      "name": "Bishkek",
+      "utility": 11,
+      "stay": 5,
+      "opens": 43,
+      "closes": 73,
+      "mandatory": false
+    },
+    {
+      "name": "Dushanbe",
+      "utility": 8,
+      "stay": 4,
+      "opens": 43,
+      "closes": 73,
+      "mandatory": false
+    },
+    {
+      "name": "Samarkand",
+      "utility": 12,
+      "stay": 4,
+      "opens": 43,
+      "closes": 73,
+      "mandatory": true
+    },
+    {
+      "name": "Istanbul",
+      "utility": 9,
+      "stay": 4,
+      "opens": 65,
+      "closes": 90,
+      "mandatory": false
+    },
+    {
+      "name": "Budapest",
+      "utility": 10,
+      "stay": 4,
+      "opens": 65,
+      "closes": 90,
+      "mandatory": true
+    },
+    {
+      "name": "Vienna",
+      "utility": 7,
+      "stay": 3,
+      "opens": 65,
+      "closes": 90,
+      "mandatory": false
+    },
+    {
+      "name": "Lisbon",
+      "utility": 0,
+      "stay": 2,
+      "opens": 65,
+      "closes": 90,
+      "mandatory": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "Nairobi",
+      "to": "Moshi",
+      "time": 1,
+      "cost": 93
+    },
+    {
+      "from": "Nairobi",
+      "to": "Zanzibar",
+      "time": 2,
+      "cost": 217
+    },
+    {
+      "from": "Nairobi",
+      "to": "Kigali",
+      "time": 2,
+      "cost": 160
+    },
+    {
+      "from": "Nairobi",
+      "to": "Bangkok",
+      "time": 3,
+      "cost": 457
+    },
+    {
+      "from": "Nairobi",
+      "to": "Hanoi",
+      "time": 3,
+      "cost": 550
+    },
+    {
+      "from": "Nairobi",
+      "to": "Luang Prabang",
+      "time": 3,
+      "cost": 489
+    },
+    {
+      "from": "Nairobi",
+      "to": "Manila",
+      "time": 2,
+      "cost": 373
+    },
+    {
+      "from": "Nairobi",
+      "to": "Siem Reap",
+      "time": 2,
+      "cost": 495
+    },
+    {
+      "from": "Moshi",
+      "to": "Zanzibar",
+      "time": 2,
+      "cost": 187
+    },
+    {
+      "from": "Moshi",
+      "to": "Kigali",
+      "time": 1,
+      "cost": 103
+    },
+    {
+      "from": "Moshi",
+      "to": "Bangkok",
+      "time": 2,
+      "cost": 327
+    },
+    {
+      "from": "Moshi",
+      "to": "Hanoi",
+      "time": 2,
+      "cost": 312
+    },
+    {
+      "from": "Moshi",
+      "to": "Luang Prabang",
+      "time": 2,
+      "cost": 558
+    },
+    {
+      "from": "Moshi",
+      "to": "Manila",
+      "time": 3,
+      "cost": 408
+    },
+    {
+      "from": "Moshi",
+      "to": "Siem Reap",
+      "time": 2,
+      "cost": 352
+    },
+    {
+      "from": "Zanzibar",
+      "to": "Moshi",
+      "time": 2,
+      "cost": 89
+    },
+    {
+      "from": "Zanzibar",
+      "to": "Kigali",
+      "time": 1,
+      "cost": 70
+    },
+    {
+      "from": "Zanzibar",
+      "to": "Bangkok",
+      "time": 2,
+      "cost": 424
+    },
+    {
+      "from": "Zanzibar",
+      "to": "Hanoi",
+      "time": 2,
+      "cost": 314
+    },
+    {
+      "from": "Zanzibar",
+      "to": "Luang Prabang",
+      "time": 3,
+      "cost": 558
+    },
+    {
+      "from": "Zanzibar",
+      "to": "Manila",
+      "time": 2,
+      "cost": 544
+    },
+    {
+      "from": "Zanzibar",
+      "to": "Siem Reap",
+      "time": 3,
+      "cost": 472
+    },
+    {
+      "from": "Kigali",
+      "to": "Moshi",
+      "time": 2,
+      "cost": 115
+    },
+    {
+      "from": "Kigali",
+      "to": "Zanzibar",
+      "time": 2,
+      "cost": 149
+    },
+    {
+      "from": "Kigali",
+      "to": "Bangkok",
+      "time": 3,
+      "cost": 463
+    },
+    {
+      "from": "Kigali",
+      "to": "Hanoi",
+      "time": 3,
+      "cost": 555
+    },
+    {
+      "from": "Kigali",
+      "to": "Luang Prabang",
+      "time": 2,
+      "cost": 554
+    },
+    {
+      "from": "Kigali",
+      "to": "Manila",
+      "time": 3,
+      "cost": 555
+    },
+    {
+      "from": "Kigali",
+      "to": "Siem Reap",
+      "time": 3,
+      "cost": 392
+    },
+    {
+      "from": "Bangkok",
+      "to": "Hanoi",
+      "time": 2,
+      "cost": 119
+    },
+    {
+      "from": "Bangkok",
+      "to": "Luang Prabang",
+      "time": 2,
+      "cost": 84
+    },
+    {
+      "from": "Bangkok",
+      "to": "Manila",
+      "time": 2,
+      "cost": 192
+    },
+    {
+      "from": "Bangkok",
+      "to": "Siem Reap",
+      "time": 1,
+      "cost": 99
+    },
+    {
+      "from": "Bangkok",
+      "to": "Almaty",
+      "time": 2,
+      "cost": 365
+    },
+    {
+      "from": "Bangkok",
+      "to": "Bishkek",
+      "time": 2,
+      "cost": 454
+    },
+    {
+      "from": "Bangkok",
+      "to": "Dushanbe",
+      "time": 2,
+      "cost": 391
+    },
+    {
+      "from": "Bangkok",
+      "to": "Samarkand",
+      "time": 3,
+      "cost": 447
+    },
+    {
+      "from": "Hanoi",
+      "to": "Bangkok",
+      "time": 2,
+      "cost": 167
+    },
+    {
+      "from": "Hanoi",
+      "to": "Luang Prabang",
+      "time": 1,
+      "cost": 161
+    },
+    {
+      "from": "Hanoi",
+      "to": "Manila",
+      "time": 1,
+      "cost": 147
+    },
+    {
+      "from": "Hanoi",
+      "to": "Siem Reap",
+      "time": 2,
+      "cost": 71
+    },
+    {
+      "from": "Hanoi",
+      "to": "Almaty",
+      "time": 3,
+      "cost": 362
+    },
+    {
+      "from": "Hanoi",
+      "to": "Bishkek",
+      "time": 3,
+      "cost": 503
+    },
+    {
+      "from": "Hanoi",
+      "to": "Dushanbe",
+      "time": 2,
+      "cost": 311
+    },
+    {
+      "from": "Hanoi",
+      "to": "Samarkand",
+      "time": 2,
+      "cost": 508
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Bangkok",
+      "time": 1,
+      "cost": 166
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Hanoi",
+      "time": 2,
+      "cost": 166
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Manila",
+      "time": 1,
+      "cost": 90
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Siem Reap",
+      "time": 2,
+      "cost": 210
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Almaty",
+      "time": 3,
+      "cost": 351
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Bishkek",
+      "time": 2,
+      "cost": 320
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Dushanbe",
+      "time": 2,
+      "cost": 339
+    },
+    {
+      "from": "Luang Prabang",
+      "to": "Samarkand",
+      "time": 2,
+      "cost": 487
+    },
+    {
+      "from": "Manila",
+      "to": "Bangkok",
+      "time": 2,
+      "cost": 113
+    },
+    {
+      "from": "Manila",
+      "to": "Hanoi",
+      "time": 2,
+      "cost": 172
+    },
+    {
+      "from": "Manila",
+      "to": "Luang Prabang",
+      "time": 1,
+      "cost": 82
+    },
+    {
+      "from": "Manila",
+      "to": "Siem Reap",
+      "time": 2,
+      "cost": 112
+    },
+    {
+      "from": "Manila",
+      "to": "Almaty",
+      "time": 3,
+      "cost": 525
+    },
+    {
+      "from": "Manila",
+      "to": "Bishkek",
+      "time": 2,
+      "cost": 533
+    },
+    {
+      "from": "Manila",
+      "to": "Dushanbe",
+      "time": 3,
+      "cost": 417
+    },
+    {
+      "from": "Manila",
+      "to": "Samarkand",
+      "time": 2,
+      "cost": 430
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Bangkok",
+      "time": 2,
+      "cost": 190
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Hanoi",
+      "time": 1,
+      "cost": 130
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Luang Prabang",
+      "time": 2,
+      "cost": 194
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Manila",
+      "time": 2,
+      "cost": 150
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Almaty",
+      "time": 2,
+      "cost": 350
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Bishkek",
+      "time": 3,
+      "cost": 432
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Dushanbe",
+      "time": 3,
+      "cost": 365
+    },
+    {
+      "from": "Siem Reap",
+      "to": "Samarkand",
+      "time": 3,
+      "cost": 381
+    },
+    {
+      "from": "Almaty",
+      "to": "Bishkek",
+      "time": 2,
+      "cost": 170
+    },
+    {
+      "from": "Almaty",
+      "to": "Dushanbe",
+      "time": 2,
+      "cost": 116
+    },
+    {
+      "from": "Almaty",
+      "to": "Samarkand",
+      "time": 2,
+      "cost": 202
+    },
+    {
+      "from": "Almaty",
+      "to": "Istanbul",
+      "time": 2,
+      "cost": 419
+    },
+    {
+      "from": "Almaty",
+      "to": "Budapest",
+      "time": 2,
+      "cost": 314
+    },
+    {
+      "from": "Almaty",
+      "to": "Vienna",
+      "time": 3,
+      "cost": 406
+    },
+    {
+      "from": "Almaty",
+      "to": "Lisbon",
+      "time": 2,
+      "cost": 388
+    },
+    {
+      "from": "Bishkek",
+      "to": "Almaty",
+      "time": 1,
+      "cost": 182
+    },
+    {
+      "from": "Bishkek",
+      "to": "Dushanbe",
+      "time": 1,
+      "cost": 148
+    },
+    {
+      "from": "Bishkek",
+      "to": "Samarkand",
+      "time": 2,
+      "cost": 146
+    },
+    {
+      "from": "Bishkek",
+      "to": "Istanbul",
+      "time": 3,
+      "cost": 411
+    },
+    {
+      "from": "Bishkek",
+      "to": "Budapest",
+      "time": 3,
+      "cost": 497
+    },
+    {
+      "from": "Bishkek",
+      "to": "Vienna",
+      "time": 3,
+      "cost": 385
+    },
+    {
+      "from": "Bishkek",
+      "to": "Lisbon",
+      "time": 2,
+      "cost": 307
+    },
+    {
+      "from": "Dushanbe",
+      "to": "Almaty",
+      "time": 1,
+      "cost": 192
+    },
+    {
+      "from": "Dushanbe",
+      "to": "Bishkek",
+      "time": 2,
+      "cost": 198
+    },
+    {
+      "from": "Dushanbe",
+      "to": "Samarkand",
+      "time": 2,
+      "cost": 151
+    },
+    {
+      "from": "Dushanbe",
+      "to": "Istanbul",
+      "time": 2,
+      "cost": 569
+    },
+    {
+      "from": "Dushanbe",
+      "to": "Budapest",
+      "time": 2,
+      "cost": 518
+    },
+    {
+      "from": "Dushanbe",
+      "to": "Vienna",
+      "time": 3,
+      "cost": 397
+    },
+    {
+      "from": "Dushanbe",
+      "to": "Lisbon",
+      "time": 3,
+      "cost": 545
+    },
+    {
+      "from": "Samarkand",
+      "to": "Almaty",
+      "time": 1,
+      "cost": 151
+    },
+    {
+      "from": "Samarkand",
+      "to": "Bishkek",
+      "time": 2,
+      "cost": 166
+    },
+    {
+      "from": "Samarkand",
+      "to": "Dushanbe",
+      "time": 2,
+      "cost": 150
+    },
+    {
+      "from": "Samarkand",
+      "to": "Istanbul",
+      "time": 2,
+      "cost": 326
+    },
+    {
+      "from": "Samarkand",
+      "to": "Budapest",
+      "time": 3,
+      "cost": 506
+    },
+    {
+      "from": "Samarkand",
+      "to": "Vienna",
+      "time": 3,
+      "cost": 360
+    },
+    {
+      "from": "Samarkand",
+      "to": "Lisbon",
+      "time": 3,
+      "cost": 549
+    },
+    {
+      "from": "Istanbul",
+      "to": "Budapest",
+      "time": 2,
+      "cost": 211
+    },
+    {
+      "from": "Istanbul",
+      "to": "Vienna",
+      "time": 1,
+      "cost": 139
+    },
+    {
+      "from": "Istanbul",
+      "to": "Lisbon",
+      "time": 1,
+      "cost": 70
+    },
+    {
+      "from": "Budapest",
+      "to": "Istanbul",
+      "time": 2,
+      "cost": 199
+    },
+    {
+      "from": "Budapest",
+      "to": "Vienna",
+      "time": 1,
+      "cost": 135
+    },
+    {
+      "from": "Budapest",
+      "to": "Lisbon",
+      "time": 1,
+      "cost": 109
+    },
+    {
+      "from": "Vienna",
+      "to": "Istanbul",
+      "time": 2,
+      "cost": 123
+    },
+    {
+      "from": "Vienna",
+      "to": "Budapest",
+      "time": 2,
+      "cost": 169
+    },
+    {
+      "from": "Vienna",
+      "to": "Lisbon",
+      "time": 2,
+      "cost": 121
+    }
+  ]
+}
