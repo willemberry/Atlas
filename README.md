@@ -2,7 +2,7 @@
 
 **Resource-constrained orienteering on directed graphs.**
 
-**[Trip Planner](https://willemberry.github.io/Atlas/)** · [Research Dashboard](https://willemberry.github.io/Atlas/demo/) · [Run locally](#interactive-demo)
+**[Trip Planner](https://willemberry.github.io/Atlas/planner/)** · [Research Dashboard](https://willemberry.github.io/Atlas/demo/) · [Run locally](#interactive-demo)
 
 Atlas computes international itineraries under time windows, required visits,
 minimum stays, transport budgets and fixed endpoints. Its core is a custom
@@ -178,7 +178,7 @@ MIT licensed.
 
 ## Interactive demo
 
-The [Trip Planner](https://willemberry.github.io/Atlas/) executes the same Python
+The [Trip Planner](https://willemberry.github.io/Atlas/planner/) executes the same Python
 solver and independent validator in a Web Worker using Pyodide 0.27.7. Build a
 custom scenario from 83 cities or your own coordinates, edit directed legs,
 set budgets and time windows, choose exact or beam search, and export your
