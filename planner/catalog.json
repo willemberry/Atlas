@@ -1,12 +1,1360 @@
 [
-["Nairobi","Africa",-1.29,36.82],["Moshi","Africa",-3.35,37.34],["Zanzibar","Africa",-6.16,39.19],["Kigali","Africa",-1.94,30.06],["Cape Town","Africa",-33.93,18.42],["Johannesburg","Africa",-26.20,28.05],["Cairo","Africa",30.04,31.24],["Marrakech","Africa",31.63,-7.98],["Addis Ababa","Africa",8.98,38.76],["Accra","Africa",5.60,-0.19],["Lagos","Africa",6.52,3.38],["Dakar","Africa",14.72,-17.47],
-["Bangkok","Southeast Asia",13.76,100.50],["Hanoi","Southeast Asia",21.03,105.85],["Luang Prabang","Southeast Asia",19.88,102.13],["Manila","Southeast Asia",14.60,120.98],["Siem Reap","Southeast Asia",13.36,103.86],["Jakarta","Southeast Asia",-6.21,106.85],["Singapore","Southeast Asia",1.35,103.82],["Kuala Lumpur","Southeast Asia",3.14,101.69],["Phnom Penh","Southeast Asia",11.56,104.93],["Ho Chi Minh City","Southeast Asia",10.82,106.63],
-["Almaty","Central Asia",43.24,76.89],["Bishkek","Central Asia",42.87,74.60],["Dushanbe","Central Asia",38.56,68.77],["Samarkand","Central Asia",39.65,66.96],["Tashkent","Central Asia",41.31,69.24],["Ashgabat","Central Asia",37.96,58.33],["Astana","Central Asia",51.17,71.43],
-["Tokyo","East Asia",35.68,139.69],["Seoul","East Asia",37.57,126.98],["Taipei","East Asia",25.03,121.57],["Hong Kong","East Asia",22.32,114.17],["Beijing","East Asia",39.90,116.41],["Shanghai","East Asia",31.23,121.47],["Ulaanbaatar","East Asia",47.92,106.92],
-["Delhi","South Asia",28.61,77.21],["Mumbai","South Asia",19.08,72.88],["Kathmandu","South Asia",27.72,85.32],["Colombo","South Asia",6.93,79.86],["Dhaka","South Asia",23.81,90.41],
-["Istanbul","Europe",41.01,28.98],["Budapest","Europe",47.50,19.04],["Vienna","Europe",48.21,16.37],["Lisbon","Europe",38.72,-9.14],["Madrid","Europe",40.42,-3.70],["Barcelona","Europe",41.39,2.17],["Paris","Europe",48.86,2.35],["London","Europe",51.51,-0.13],["Dublin","Europe",53.35,-6.26],["Rome","Europe",41.90,12.50],["Athens","Europe",37.98,23.73],["Prague","Europe",50.08,14.44],["Berlin","Europe",52.52,13.41],["Amsterdam","Europe",52.37,4.90],["Copenhagen","Europe",55.68,12.57],["Oslo","Europe",59.91,10.75],["Stockholm","Europe",59.33,18.07],["Zurich","Europe",47.38,8.54],["Sarajevo","Europe",43.86,18.41],["Tirana","Europe",41.33,19.82],
-["Dubai","Middle East",25.20,55.27],["Muscat","Middle East",23.59,58.41],["Amman","Middle East",31.95,35.91],["Doha","Middle East",25.29,51.53],
-["New York","North America",40.71,-74.01],["San Francisco","North America",37.77,-122.42],["Chicago","North America",41.88,-87.63],["Toronto","North America",43.65,-79.38],["Vancouver","North America",49.28,-123.12],["Mexico City","North America",19.43,-99.13],["Panama City","Central America",8.98,-79.52],["San Jose, Costa Rica","Central America",9.93,-84.08],
-["Bogota","South America",4.71,-74.07],["Lima","South America",-12.05,-77.04],["Buenos Aires","South America",-34.60,-58.38],["Santiago","South America",-33.45,-70.67],["Rio de Janeiro","South America",-22.91,-43.17],["Sao Paulo","South America",-23.55,-46.63],
-["Sydney","Oceania",-33.87,151.21],["Melbourne","Oceania",-37.81,144.96],["Auckland","Oceania",-36.85,174.76],["Nadi","Oceania",-17.78,177.44]
+ [
+  "Nairobi",
+  "Africa",
+  -1.29,
+  36.82,
+  "Kenya"
+ ],
+ [
+  "Moshi",
+  "Africa",
+  -3.35,
+  37.34,
+  "Tanzania"
+ ],
+ [
+  "Zanzibar",
+  "Africa",
+  -6.16,
+  39.19,
+  "Tanzania"
+ ],
+ [
+  "Kigali",
+  "Africa",
+  -1.94,
+  30.06,
+  "Rwanda"
+ ],
+ [
+  "Cape Town",
+  "Africa",
+  -33.93,
+  18.42,
+  "South Africa"
+ ],
+ [
+  "Johannesburg",
+  "Africa",
+  -26.2,
+  28.05,
+  "South Africa"
+ ],
+ [
+  "Cairo",
+  "Africa",
+  30.04,
+  31.24,
+  "Egypt"
+ ],
+ [
+  "Marrakech",
+  "Africa",
+  31.63,
+  -7.98,
+  "Morocco"
+ ],
+ [
+  "Addis Ababa",
+  "Africa",
+  8.98,
+  38.76,
+  "Ethiopia"
+ ],
+ [
+  "Accra",
+  "Africa",
+  5.6,
+  -0.19,
+  "Ghana"
+ ],
+ [
+  "Lagos",
+  "Africa",
+  6.52,
+  3.38,
+  "Nigeria"
+ ],
+ [
+  "Dakar",
+  "Africa",
+  14.72,
+  -17.47,
+  "Senegal"
+ ],
+ [
+  "Bangkok",
+  "Southeast Asia",
+  13.76,
+  100.5,
+  "Thailand"
+ ],
+ [
+  "Hanoi",
+  "Southeast Asia",
+  21.03,
+  105.85,
+  "Vietnam"
+ ],
+ [
+  "Luang Prabang",
+  "Southeast Asia",
+  19.88,
+  102.13,
+  "Laos"
+ ],
+ [
+  "Manila",
+  "Southeast Asia",
+  14.6,
+  120.98,
+  "Philippines"
+ ],
+ [
+  "Siem Reap",
+  "Southeast Asia",
+  13.36,
+  103.86,
+  "Cambodia"
+ ],
+ [
+  "Jakarta",
+  "Southeast Asia",
+  -6.21,
+  106.85,
+  "Indonesia"
+ ],
+ [
+  "Singapore",
+  "Southeast Asia",
+  1.35,
+  103.82,
+  "Singapore"
+ ],
+ [
+  "Kuala Lumpur",
+  "Southeast Asia",
+  3.14,
+  101.69,
+  "Malaysia"
+ ],
+ [
+  "Phnom Penh",
+  "Southeast Asia",
+  11.56,
+  104.93,
+  "Cambodia"
+ ],
+ [
+  "Ho Chi Minh City",
+  "Southeast Asia",
+  10.82,
+  106.63,
+  "Vietnam"
+ ],
+ [
+  "Almaty",
+  "Central Asia",
+  43.24,
+  76.89,
+  "Kazakhstan"
+ ],
+ [
+  "Bishkek",
+  "Central Asia",
+  42.87,
+  74.6,
+  "Kyrgyzstan"
+ ],
+ [
+  "Dushanbe",
+  "Central Asia",
+  38.56,
+  68.77,
+  "Tajikistan"
+ ],
+ [
+  "Samarkand",
+  "Central Asia",
+  39.65,
+  66.96,
+  "Uzbekistan"
+ ],
+ [
+  "Tashkent",
+  "Central Asia",
+  41.31,
+  69.24,
+  "Uzbekistan"
+ ],
+ [
+  "Ashgabat",
+  "Central Asia",
+  37.96,
+  58.33,
+  "Turkmenistan"
+ ],
+ [
+  "Astana",
+  "Central Asia",
+  51.17,
+  71.43,
+  "Kazakhstan"
+ ],
+ [
+  "Tokyo",
+  "East Asia",
+  35.68,
+  139.69,
+  "Japan"
+ ],
+ [
+  "Seoul",
+  "East Asia",
+  37.57,
+  126.98,
+  "South Korea"
+ ],
+ [
+  "Taipei",
+  "East Asia",
+  25.03,
+  121.57,
+  "Taiwan"
+ ],
+ [
+  "Hong Kong",
+  "East Asia",
+  22.32,
+  114.17,
+  "Hong Kong SAR"
+ ],
+ [
+  "Beijing",
+  "East Asia",
+  39.9,
+  116.41,
+  "China"
+ ],
+ [
+  "Shanghai",
+  "East Asia",
+  31.23,
+  121.47,
+  "China"
+ ],
+ [
+  "Ulaanbaatar",
+  "East Asia",
+  47.92,
+  106.92,
+  "Mongolia"
+ ],
+ [
+  "Delhi",
+  "South Asia",
+  28.61,
+  77.21,
+  "India"
+ ],
+ [
+  "Mumbai",
+  "South Asia",
+  19.08,
+  72.88,
+  "India"
+ ],
+ [
+  "Kathmandu",
+  "South Asia",
+  27.72,
+  85.32,
+  "Nepal"
+ ],
+ [
+  "Colombo",
+  "South Asia",
+  6.93,
+  79.86,
+  "Sri Lanka"
+ ],
+ [
+  "Dhaka",
+  "South Asia",
+  23.81,
+  90.41,
+  "Bangladesh"
+ ],
+ [
+  "Istanbul",
+  "Europe",
+  41.01,
+  28.98,
+  "Türkiye"
+ ],
+ [
+  "Budapest",
+  "Europe",
+  47.5,
+  19.04,
+  "Hungary"
+ ],
+ [
+  "Vienna",
+  "Europe",
+  48.21,
+  16.37,
+  "Austria"
+ ],
+ [
+  "Lisbon",
+  "Europe",
+  38.72,
+  -9.14,
+  "Portugal"
+ ],
+ [
+  "Madrid",
+  "Europe",
+  40.42,
+  -3.7,
+  "Spain"
+ ],
+ [
+  "Barcelona",
+  "Europe",
+  41.39,
+  2.17,
+  "Spain"
+ ],
+ [
+  "Paris",
+  "Europe",
+  48.86,
+  2.35,
+  "France"
+ ],
+ [
+  "London",
+  "Europe",
+  51.51,
+  -0.13,
+  "United Kingdom"
+ ],
+ [
+  "Dublin",
+  "Europe",
+  53.35,
+  -6.26,
+  "Ireland"
+ ],
+ [
+  "Rome",
+  "Europe",
+  41.9,
+  12.5,
+  "Italy"
+ ],
+ [
+  "Athens",
+  "Europe",
+  37.98,
+  23.73,
+  "Greece"
+ ],
+ [
+  "Prague",
+  "Europe",
+  50.08,
+  14.44,
+  "Czechia"
+ ],
+ [
+  "Berlin",
+  "Europe",
+  52.52,
+  13.41,
+  "Germany"
+ ],
+ [
+  "Amsterdam",
+  "Europe",
+  52.37,
+  4.9,
+  "Netherlands"
+ ],
+ [
+  "Copenhagen",
+  "Europe",
+  55.68,
+  12.57,
+  "Denmark"
+ ],
+ [
+  "Oslo",
+  "Europe",
+  59.91,
+  10.75,
+  "Norway"
+ ],
+ [
+  "Stockholm",
+  "Europe",
+  59.33,
+  18.07,
+  "Sweden"
+ ],
+ [
+  "Zurich",
+  "Europe",
+  47.38,
+  8.54,
+  "Switzerland"
+ ],
+ [
+  "Sarajevo",
+  "Europe",
+  43.86,
+  18.41,
+  "Bosnia and Herzegovina"
+ ],
+ [
+  "Tirana",
+  "Europe",
+  41.33,
+  19.82,
+  "Albania"
+ ],
+ [
+  "Dubai",
+  "Middle East",
+  25.2,
+  55.27,
+  "United Arab Emirates"
+ ],
+ [
+  "Muscat",
+  "Middle East",
+  23.59,
+  58.41,
+  "Oman"
+ ],
+ [
+  "Amman",
+  "Middle East",
+  31.95,
+  35.91,
+  "Jordan"
+ ],
+ [
+  "Doha",
+  "Middle East",
+  25.29,
+  51.53,
+  "Qatar"
+ ],
+ [
+  "New York",
+  "North America",
+  40.71,
+  -74.01,
+  "United States"
+ ],
+ [
+  "San Francisco",
+  "North America",
+  37.77,
+  -122.42,
+  "United States"
+ ],
+ [
+  "Chicago",
+  "North America",
+  41.88,
+  -87.63,
+  "United States"
+ ],
+ [
+  "Toronto",
+  "North America",
+  43.65,
+  -79.38,
+  "Canada"
+ ],
+ [
+  "Vancouver",
+  "North America",
+  49.28,
+  -123.12,
+  "Canada"
+ ],
+ [
+  "Mexico City",
+  "North America",
+  19.43,
+  -99.13,
+  "Mexico"
+ ],
+ [
+  "Panama City",
+  "Central America",
+  8.98,
+  -79.52,
+  "Panama"
+ ],
+ [
+  "San Jose, Costa Rica",
+  "Central America",
+  9.93,
+  -84.08,
+  "Costa Rica"
+ ],
+ [
+  "Bogota",
+  "South America",
+  4.71,
+  -74.07,
+  "Colombia"
+ ],
+ [
+  "Lima",
+  "South America",
+  -12.05,
+  -77.04,
+  "Peru"
+ ],
+ [
+  "Buenos Aires",
+  "South America",
+  -34.6,
+  -58.38,
+  "Argentina"
+ ],
+ [
+  "Santiago",
+  "South America",
+  -33.45,
+  -70.67,
+  "Chile"
+ ],
+ [
+  "Rio de Janeiro",
+  "South America",
+  -22.91,
+  -43.17,
+  "Brazil"
+ ],
+ [
+  "Sao Paulo",
+  "South America",
+  -23.55,
+  -46.63,
+  "Brazil"
+ ],
+ [
+  "Sydney",
+  "Oceania",
+  -33.87,
+  151.21,
+  "Australia"
+ ],
+ [
+  "Melbourne",
+  "Oceania",
+  -37.81,
+  144.96,
+  "Australia"
+ ],
+ [
+  "Auckland",
+  "Oceania",
+  -36.85,
+  174.76,
+  "New Zealand"
+ ],
+ [
+  "Nadi",
+  "Oceania",
+  -17.78,
+  177.44,
+  "Fiji"
+ ],
+ [
+  "Arusha",
+  "Africa",
+  -3.37,
+  36.69,
+  "Tanzania"
+ ],
+ [
+  "Dar es Salaam",
+  "Africa",
+  -6.79,
+  39.21,
+  "Tanzania"
+ ],
+ [
+  "Mwanza",
+  "Africa",
+  -2.52,
+  32.9,
+  "Tanzania"
+ ],
+ [
+  "Mombasa",
+  "Africa",
+  -4.04,
+  39.67,
+  "Kenya"
+ ],
+ [
+  "Naivasha",
+  "Africa",
+  -0.72,
+  36.43,
+  "Kenya"
+ ],
+ [
+  "Lamu",
+  "Africa",
+  -2.27,
+  40.9,
+  "Kenya"
+ ],
+ [
+  "Entebbe",
+  "Africa",
+  0.05,
+  32.46,
+  "Uganda"
+ ],
+ [
+  "Kampala",
+  "Africa",
+  0.35,
+  32.58,
+  "Uganda"
+ ],
+ [
+  "Jinja",
+  "Africa",
+  0.44,
+  33.2,
+  "Uganda"
+ ],
+ [
+  "Bujumbura",
+  "Africa",
+  -3.38,
+  29.36,
+  "Burundi"
+ ],
+ [
+  "Lusaka",
+  "Africa",
+  -15.42,
+  28.28,
+  "Zambia"
+ ],
+ [
+  "Livingstone",
+  "Africa",
+  -17.85,
+  25.86,
+  "Zambia"
+ ],
+ [
+  "Victoria Falls",
+  "Africa",
+  -17.93,
+  25.84,
+  "Zimbabwe"
+ ],
+ [
+  "Harare",
+  "Africa",
+  -17.83,
+  31.05,
+  "Zimbabwe"
+ ],
+ [
+  "Windhoek",
+  "Africa",
+  -22.56,
+  17.08,
+  "Namibia"
+ ],
+ [
+  "Swakopmund",
+  "Africa",
+  -22.68,
+  14.53,
+  "Namibia"
+ ],
+ [
+  "Maun",
+  "Africa",
+  -19.99,
+  23.42,
+  "Botswana"
+ ],
+ [
+  "Gaborone",
+  "Africa",
+  -24.65,
+  25.91,
+  "Botswana"
+ ],
+ [
+  "Maputo",
+  "Africa",
+  -25.97,
+  32.58,
+  "Mozambique"
+ ],
+ [
+  "Tofo",
+  "Africa",
+  -23.86,
+  35.54,
+  "Mozambique"
+ ],
+ [
+  "Antananarivo",
+  "Africa",
+  -18.91,
+  47.52,
+  "Madagascar"
+ ],
+ [
+  "Durban",
+  "Africa",
+  -29.86,
+  31.02,
+  "South Africa"
+ ],
+ [
+  "Luxor",
+  "Africa",
+  25.69,
+  32.64,
+  "Egypt"
+ ],
+ [
+  "Fes",
+  "Africa",
+  34.03,
+  -5.0,
+  "Morocco"
+ ],
+ [
+  "Chiang Mai",
+  "Southeast Asia",
+  18.79,
+  98.99,
+  "Thailand"
+ ],
+ [
+  "Pai",
+  "Southeast Asia",
+  19.36,
+  98.44,
+  "Thailand"
+ ],
+ [
+  "Krabi",
+  "Southeast Asia",
+  8.09,
+  98.91,
+  "Thailand"
+ ],
+ [
+  "Phuket",
+  "Southeast Asia",
+  7.88,
+  98.39,
+  "Thailand"
+ ],
+ [
+  "Vientiane",
+  "Southeast Asia",
+  17.97,
+  102.63,
+  "Laos"
+ ],
+ [
+  "Vang Vieng",
+  "Southeast Asia",
+  18.92,
+  102.45,
+  "Laos"
+ ],
+ [
+  "Ha Long",
+  "Southeast Asia",
+  20.95,
+  107.07,
+  "Vietnam"
+ ],
+ [
+  "Hue",
+  "Southeast Asia",
+  16.46,
+  107.59,
+  "Vietnam"
+ ],
+ [
+  "Hoi An",
+  "Southeast Asia",
+  15.88,
+  108.34,
+  "Vietnam"
+ ],
+ [
+  "Da Nang",
+  "Southeast Asia",
+  16.05,
+  108.2,
+  "Vietnam"
+ ],
+ [
+  "Da Lat",
+  "Southeast Asia",
+  11.94,
+  108.44,
+  "Vietnam"
+ ],
+ [
+  "Battambang",
+  "Southeast Asia",
+  13.1,
+  103.2,
+  "Cambodia"
+ ],
+ [
+  "Kampot",
+  "Southeast Asia",
+  10.61,
+  104.18,
+  "Cambodia"
+ ],
+ [
+  "Cebu City",
+  "Southeast Asia",
+  10.32,
+  123.9,
+  "Philippines"
+ ],
+ [
+  "El Nido",
+  "Southeast Asia",
+  11.2,
+  119.41,
+  "Philippines"
+ ],
+ [
+  "Coron",
+  "Southeast Asia",
+  12.0,
+  120.2,
+  "Philippines"
+ ],
+ [
+  "General Luna, Siargao",
+  "Southeast Asia",
+  9.78,
+  126.16,
+  "Philippines"
+ ],
+ [
+  "Ubud",
+  "Southeast Asia",
+  -8.51,
+  115.26,
+  "Indonesia"
+ ],
+ [
+  "Yogyakarta",
+  "Southeast Asia",
+  -7.8,
+  110.37,
+  "Indonesia"
+ ],
+ [
+  "Labuan Bajo",
+  "Southeast Asia",
+  -8.5,
+  119.89,
+  "Indonesia"
+ ],
+ [
+  "Mataram",
+  "Southeast Asia",
+  -8.58,
+  116.1,
+  "Indonesia"
+ ],
+ [
+  "George Town",
+  "Southeast Asia",
+  5.41,
+  100.34,
+  "Malaysia"
+ ],
+ [
+  "Kota Kinabalu",
+  "Southeast Asia",
+  5.98,
+  116.07,
+  "Malaysia"
+ ],
+ [
+  "Kuching",
+  "Southeast Asia",
+  1.55,
+  110.36,
+  "Malaysia"
+ ],
+ [
+  "Osh",
+  "Central Asia",
+  40.53,
+  72.8,
+  "Kyrgyzstan"
+ ],
+ [
+  "Karakol",
+  "Central Asia",
+  42.49,
+  78.39,
+  "Kyrgyzstan"
+ ],
+ [
+  "Naryn",
+  "Central Asia",
+  41.43,
+  76.0,
+  "Kyrgyzstan"
+ ],
+ [
+  "Turkistan",
+  "Central Asia",
+  43.3,
+  68.27,
+  "Kazakhstan"
+ ],
+ [
+  "Khujand",
+  "Central Asia",
+  40.28,
+  69.62,
+  "Tajikistan"
+ ],
+ [
+  "Khorog",
+  "Central Asia",
+  37.49,
+  71.55,
+  "Tajikistan"
+ ],
+ [
+  "Bukhara",
+  "Central Asia",
+  39.77,
+  64.42,
+  "Uzbekistan"
+ ],
+ [
+  "Khiva",
+  "Central Asia",
+  41.38,
+  60.36,
+  "Uzbekistan"
+ ],
+ [
+  "Mary",
+  "Central Asia",
+  37.6,
+  61.83,
+  "Turkmenistan"
+ ],
+ [
+  "Belgrade",
+  "Europe",
+  44.82,
+  20.46,
+  "Serbia"
+ ],
+ [
+  "Novi Sad",
+  "Europe",
+  45.27,
+  19.83,
+  "Serbia"
+ ],
+ [
+  "Kotor",
+  "Europe",
+  42.42,
+  18.77,
+  "Montenegro"
+ ],
+ [
+  "Podgorica",
+  "Europe",
+  42.44,
+  19.26,
+  "Montenegro"
+ ],
+ [
+  "Mostar",
+  "Europe",
+  43.34,
+  17.81,
+  "Bosnia and Herzegovina"
+ ],
+ [
+  "Skopje",
+  "Europe",
+  42.0,
+  21.43,
+  "North Macedonia"
+ ],
+ [
+  "Ohrid",
+  "Europe",
+  41.12,
+  20.8,
+  "North Macedonia"
+ ],
+ [
+  "Pristina",
+  "Europe",
+  42.66,
+  21.17,
+  "Kosovo"
+ ],
+ [
+  "Dubrovnik",
+  "Europe",
+  42.65,
+  18.09,
+  "Croatia"
+ ],
+ [
+  "Split",
+  "Europe",
+  43.51,
+  16.44,
+  "Croatia"
+ ],
+ [
+  "Zagreb",
+  "Europe",
+  45.81,
+  15.98,
+  "Croatia"
+ ],
+ [
+  "Ljubljana",
+  "Europe",
+  46.05,
+  14.51,
+  "Slovenia"
+ ],
+ [
+  "Sofia",
+  "Europe",
+  42.7,
+  23.32,
+  "Bulgaria"
+ ],
+ [
+  "Bucharest",
+  "Europe",
+  44.43,
+  26.1,
+  "Romania"
+ ],
+ [
+  "Brasov",
+  "Europe",
+  45.66,
+  25.61,
+  "Romania"
+ ],
+ [
+  "Thessaloniki",
+  "Europe",
+  40.64,
+  22.94,
+  "Greece"
+ ],
+ [
+  "Porto",
+  "Europe",
+  41.16,
+  -8.63,
+  "Portugal"
+ ],
+ [
+  "Seville",
+  "Europe",
+  37.39,
+  -5.98,
+  "Spain"
+ ],
+ [
+  "Granada",
+  "Europe",
+  37.18,
+  -3.6,
+  "Spain"
+ ],
+ [
+  "Nice",
+  "Europe",
+  43.71,
+  7.26,
+  "France"
+ ],
+ [
+  "Lyon",
+  "Europe",
+  45.76,
+  4.84,
+  "France"
+ ],
+ [
+  "Florence",
+  "Europe",
+  43.77,
+  11.26,
+  "Italy"
+ ],
+ [
+  "Naples",
+  "Europe",
+  40.85,
+  14.27,
+  "Italy"
+ ],
+ [
+  "Venice",
+  "Europe",
+  45.44,
+  12.33,
+  "Italy"
+ ],
+ [
+  "Edinburgh",
+  "Europe",
+  55.95,
+  -3.19,
+  "United Kingdom"
+ ],
+ [
+  "Brussels",
+  "Europe",
+  50.85,
+  4.35,
+  "Belgium"
+ ],
+ [
+  "Krakow",
+  "Europe",
+  50.06,
+  19.94,
+  "Poland"
+ ],
+ [
+  "Warsaw",
+  "Europe",
+  52.23,
+  21.01,
+  "Poland"
+ ],
+ [
+  "Jaipur",
+  "South Asia",
+  26.91,
+  75.79,
+  "India"
+ ],
+ [
+  "Udaipur",
+  "South Asia",
+  24.59,
+  73.71,
+  "India"
+ ],
+ [
+  "Varanasi",
+  "South Asia",
+  25.32,
+  82.97,
+  "India"
+ ],
+ [
+  "Kochi",
+  "South Asia",
+  9.93,
+  76.27,
+  "India"
+ ],
+ [
+  "Pokhara",
+  "South Asia",
+  28.21,
+  83.99,
+  "Nepal"
+ ],
+ [
+  "Ella",
+  "South Asia",
+  6.87,
+  81.05,
+  "Sri Lanka"
+ ],
+ [
+  "Kandy",
+  "South Asia",
+  7.29,
+  80.64,
+  "Sri Lanka"
+ ],
+ [
+  "Medellin",
+  "South America",
+  6.25,
+  -75.57,
+  "Colombia"
+ ],
+ [
+  "Cartagena",
+  "South America",
+  10.39,
+  -75.48,
+  "Colombia"
+ ],
+ [
+  "Quito",
+  "South America",
+  -0.18,
+  -78.47,
+  "Ecuador"
+ ],
+ [
+  "Cuenca",
+  "South America",
+  -2.9,
+  -79.0,
+  "Ecuador"
+ ],
+ [
+  "Cusco",
+  "South America",
+  -13.52,
+  -71.97,
+  "Peru"
+ ],
+ [
+  "Arequipa",
+  "South America",
+  -16.4,
+  -71.54,
+  "Peru"
+ ],
+ [
+  "La Paz",
+  "South America",
+  -16.5,
+  -68.15,
+  "Bolivia"
+ ],
+ [
+  "Uyuni",
+  "South America",
+  -20.46,
+  -66.83,
+  "Bolivia"
+ ],
+ [
+  "Salta",
+  "South America",
+  -24.78,
+  -65.41,
+  "Argentina"
+ ],
+ [
+  "Bariloche",
+  "South America",
+  -41.13,
+  -71.31,
+  "Argentina"
+ ],
+ [
+  "Valparaiso",
+  "South America",
+  -33.05,
+  -71.62,
+  "Chile"
+ ],
+ [
+  "San Pedro de Atacama",
+  "South America",
+  -22.91,
+  -68.2,
+  "Chile"
+ ],
+ [
+  "Montevideo",
+  "South America",
+  -34.9,
+  -56.16,
+  "Uruguay"
+ ],
+ [
+  "Oaxaca",
+  "North America",
+  17.07,
+  -96.73,
+  "Mexico"
+ ],
+ [
+  "San Cristobal de las Casas",
+  "North America",
+  16.74,
+  -92.64,
+  "Mexico"
+ ],
+ [
+  "Antigua Guatemala",
+  "Central America",
+  14.56,
+  -90.73,
+  "Guatemala"
+ ],
+ [
+  "Flores",
+  "Central America",
+  16.93,
+  -89.89,
+  "Guatemala"
+ ],
+ [
+  "Leon",
+  "Central America",
+  12.44,
+  -86.88,
+  "Nicaragua"
+ ],
+ [
+  "Granada, Nicaragua",
+  "Central America",
+  11.93,
+  -85.96,
+  "Nicaragua"
+ ]
 ]

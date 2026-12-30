@@ -176,26 +176,42 @@ Local verification: [44 tests passed and 97% combined line/branch coverage](docs
 
 MIT licensed.
 
-## Interactive demo
+## Interactive backpacking planner (v1.2)
 
-The [Trip Planner](https://willemberry.github.io/Atlas/planner/) executes the same Python
-solver and independent validator in a Web Worker using Pyodide 0.27.7. Build a
-custom scenario from 83 cities or your own coordinates, edit directed legs,
-set budgets and time windows, choose exact or beam search, and export your
-scenario or verified itinerary. The [Research Dashboard](https://willemberry.github.io/Atlas/demo/)
-continues to display the original measured results.
+The [Trip Planner](https://willemberry.github.io/Atlas/planner/) executes the same
+Python solver and independent route validator in a Web Worker using Pyodide
+0.27.7. The [Research Dashboard](https://willemberry.github.io/Atlas/demo/)
+preserves the original measured results.
 
-![Atlas browser planner](docs/planner.png)
+- Explore 194 approximate city-centre locations with a world map, country and
+  region filters, zoom and pan. Add cities or custom coordinates.
+- Choose a start, finish, departure date, finish deadline, priority, minimum
+  stays, must-visit cities and editable directed transportation legs.
+- Load six trip starters (90-day international expedition, Southeast Asia,
+  Central Asia, Europe, Africa and custom) or the original research scenario.
+- Schedule fixed check-in commitments and arrival deadlines. A fixed check-in
+  constrains the service interval; an early arrival can wait until check-in.
+- Estimate lodging and living spending per elapsed day, including transit and
+  waiting. These are separate from the transportation budget and are not
+  constraints or objectives of the mathematical solver.
+- Save up to eight named local snapshots and compare two or more by running
+  the actual solver for each. Export scenario JSON, itinerary JSON, CSV or
+  print a calendar-dated itinerary with notes to PDF using the browser.
+
+![Atlas backpacking planner with a computed 90-day route](docs/planner.png)
+
+![A verified route summary including illustrative daily expenses](docs/planner-results.png)
 
 The Pages build packages the pinned Pyodide runtime (about 14 MB including
 WebAssembly and standard library), the original standard-library Python source
-and static assets. No backend, API requests, third-party map tiles or uploads
-of user scenarios are required. Initial runtime loading requires network
+and static assets. No backend, external optimization API, third-party map tiles,
+or uploads of user scenarios are required. Initial runtime loading requires network
 access to the hosted static files. Pyodide is distributed under
 [MPL-2.0 with upstream source](https://github.com/pyodide/pyodide/tree/0.27.7);
 its Python and bundled components retain their upstream licenses. Geographic
 land data is Natural Earth 1:110m (public domain), packaged by
-[world-atlas](https://github.com/topojson/world-atlas).
+[world-atlas](https://github.com/topojson/world-atlas); city coordinates are
+approximate and the map lines show itinerary sequence, not actual flight routes.
 
 Run locally from the repository root (Node.js 22+ and Python 3.10+):
 
@@ -207,18 +223,23 @@ python -m http.server 8000 --directory _site
 
 Open [localhost:8000](http://localhost:8000/) or
 [localhost:8000/demo/](http://localhost:8000/demo/). Run browser integration
-tests with `npx playwright install chromium && npm run test:browser` after building.
-The tests launch the worker in Chromium, export the scenario, independently
-run the Python CLI with the equivalent inputs, and compare solver outputs.
-They also check infeasibility, scenario edits, local save/restore and mobile layout.
+tests with `npx playwright install chromium && npm run test:browser` after
+building. Hosted CI uses the pinned packaged Chromium. The integration tests
+launch the actual Python Web Worker, export equivalent problems to the Python
+CLI, and compare full routes and objective totals. They check scenario edits,
+date commitments, directed legs, map selection, presets, three-way comparison,
+infeasibility, CSV and JSON exports, print invocation, local storage, and mobile
+layout. The original Python test suite remains unchanged.
 
 The planner caps selected cities at 24, time horizons at 365 days, exact
 search at 20,000 states and beam search at width 64 / 3,000 expanded states.
 A 30-second computation deadline and cancel button terminate the worker;
 interrupted searches yield no proof. Synthetic estimates use straight-line
-great-circle distance and simple cost/time formulas; they are not flight
-quotes. Any directed edge can be edited or excluded. Optimality is relative
-to the input graph, costs, preferences, windows and fixed endpoints. Elapsed
-time includes stays, transit and waiting; dates use whole relative UTC days.
+great-circle distance and simple cost/time formulas; they are not flight quotes.
+Any directed edge can be edited or excluded. Optimality is relative to the
+input graph, costs, preferences, windows and fixed endpoints. Elapsed time
+includes stays, transit and waiting; dates use whole relative UTC days. The
+90-day starter is illustrative, not a personal travel schedule. Country
+and regional labels are geographic catalogue metadata, not visa guidance.
 Scenarios remain in browser storage when explicitly saved or in files when
 exported. No data is transmitted to an optimization service.
