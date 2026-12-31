@@ -65,8 +65,13 @@ class Problem:
     @classmethod
     def from_dict(cls, data: dict) -> "Problem":
         try:
-            if set(data) != {"destinations", "edges", "start", "end", "horizon", "budget"}:
+            if not isinstance(data, dict) or set(data) != {"destinations", "edges", "start", "end", "horizon", "budget"}:
                 raise ValueError("unexpected or missing problem fields")
+            for field in ("destinations", "edges"):
+                if not isinstance(data[field], list) or any(
+                    not isinstance(record, dict) for record in data[field]
+                ):
+                    raise ValueError(f"{field} must be an array of objects")
             ds = tuple(Destination(**d) for d in data["destinations"])
             edges = {}
             for record in data["edges"]:

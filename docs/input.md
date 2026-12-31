@@ -2,6 +2,7 @@
 
 See [mini.json](../examples/mini.json). All fields are required except
 `mandatory`, which defaults to false. Unknown root/edge fields are rejected.
+The root must be a JSON object; `destinations` and `edges` must be arrays of objects.
 Names are unique nonblank strings; terminals must differ. All numeric inputs
 are nonnegative integers (JSON booleans do not count as integers).
 
