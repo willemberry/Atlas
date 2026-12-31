@@ -7,6 +7,16 @@ from .model import Problem
 from .search import solve
 
 
+def _unique_object(pairs):
+    """Reject ambiguous JSON objects rather than silently using the last key."""
+    obj = {}
+    for key, value in pairs:
+        if key in obj:
+            raise ValueError(f"duplicate JSON key: {key}")
+        obj[key] = value
+    return obj
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("instance",type=Path)
@@ -17,7 +27,7 @@ def main(argv=None):
     ap.add_argument("--budgets",type=int,nargs="+",help="solve independently at each budget")
     args=ap.parse_args(argv)
     try:
-        p=Problem.from_dict(json.loads(args.instance.read_text(encoding="utf-8")))
+        p=Problem.from_dict(json.loads(args.instance.read_text(encoding="utf-8"), object_pairs_hook=_unique_object))
         def run(q):
             if args.algorithm=="reference":
                 from .reference import reference
